@@ -1,0 +1,156 @@
+/*.main{
+* margin-top: 50px;
+ margin-bottom: 50px;
+ margin-left: 50px;
+ margin-right: 50px;* instead of this we can use margin*
+ margin:50px;
+  margin:50px 50px 50px 50px; /* top right bottom left *
+  margin:50px;
+}
+p{
+  color:black;
+  /*border-top:solid 2px;
+  border-bottom:solid 2px;
+  border-left: dotted 2px;
+  border-right: dashed 2px;*
+  background-color: lightblue;
+  border-style: solid;
+  /*border-radius:10px;*
+  border-top-left-radius: 10px;
+  /*border-top-right-radius: 10px;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;*
+  padding-top:100px; space will be on top
+  padding-bottom:100px; space will be on bottom
+  padding-left:100px; space will be on left
+  padding-right:100px;  /* space will be on right *
+  padding:100px;
+  /*padding: 10px 20px 30px 40px; 
+  padding: 10px 20px; * top/bottom right/left 
+  border-color: black;
+  background-image: url('https://imgs.search.brave.com/xzJD91M2STMxpmEUsLpo3xPxWhjTca5oVTlPBeHuvH8/rs:fit:500:0:0:0/g:ce/aHR0cHM6Ly9pbWdz/LnNlYXJjaC5icmF2/ZS5jb20vSzBUQlA0/dUF6N1BhM1VieU9u/djV0SWgyNDZsTmxv/ZDFOLXZQU0NEdlV1/RS9yczpmaXQ6NTAw/OjA6MDowL2c6Y2Uv/YUhSMGNITTZMeTlz/YjJkdi9kSGx3TG5W/ekwyWnBiR1V2L2Ru/TXRZMjlrWlM1emRt/Yw.jpeg');
+  background-repeat : no-repeat;
+  background-size: cover; /* cover, contain, auto 
+  background-position: center; /* top, bottom, left, right, center 
+}*/
+/*p{
+  background-color: blanchedalmond;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size:cover;
+}
+.main{
+  margin-top: 50px;
+  margin-right: 50px;
+  margin-bottom: 50px;
+  margin-left: 50px;
+  margin:0px 100px 0px 100px;
+  border-top: 10px;
+  margin: 50px;
+  
+  
+}
+
+p{
+  border-color: black;
+  border: dashed ;
+  border-top:solid 5px rgb(28, 1, 6);
+  border-radius: 10px;
+  border-radius: 10px;
+  padding: 100px;
+  border-style: double;
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 100px;
+  padding-right: 50px ;
+  padding-left: 50px;
+  padding-bottom: 30px;
+  padding-top: 10px;
+  color:red;
+  background-image: url("https://imgs.search.brave.com/XryCWtaPsfTH3poX8p9-SAeLVzM_bV8CAXU6t73NnhE/rs:fit:500:0:0:0/g:ce/aHR0cHM6Ly9pbWdz/LnNlYXJjaC5icmF2/ZS5jb20va080TTJC/dXA4ZVFjNEZFWG1Y/YTRaeEpTbnctdG1z/VGJkeVQ1aVZzUHRN/TS9yczpmaXQ6NTAw/OjA6MDowL2c6Y2Uv/YUhSMGNITTZMeTlz/YjJkdi9jeTEzYjNK/c1pDNXVaWFF2L2Qz/QXRZMjl1ZEdWdWRD/OTEvY0d4dllXUnpM/ekl3TWpNdi9NRGd2/VW1WaFkzUXRURzlu/L2J5MDFNREI0TWpn/eExuQnUvWnc.jpeg");
+}*/
+
+
+.menu{
+  margin: 5px;
+  background-color: rgba(4, 4, 255, 0.489);
+  padding: 10px;
+  border: solid;
+  border-radius: 20px;
+  display:flex;
+  flex-direction: row;
+}
+.item {
+  display: flex;
+  padding: 10px; 
+ display: flex;
+  flex-direction: row;
+}
+.item>div{
+  padding: 10px;
+}
+@media (min-width:700px){
+  .menu>div{
+  padding: 10px;
+  flex-direction: row;
+
+  }
+}
+.workarea{
+  margin: 5px;
+  border-style: solid;
+  border-color: black;
+  border-radius: 20px;
+  padding: 10px;
+  background-color: bisque;
+}
+.panel{
+  padding:30px;
+   border:solid;
+   margin:5px;
+   border-radius:20px;
+   background:linear-gradient(to right, rgb(206, 80, 105),rgba(213, 63, 186, 0.782));
+  }
+.blink{
+  color:black;
+  font-weight: bolder;
+  animation: blinkColors 1s infinite;
+}
+@keyframes blinkColors{
+  0% { color: red; }
+  25% { color: green; }
+  50% { color: blue; }
+  75% { color: orange; }
+  100% { color: purple; }
+}
+.subitems{
+  display:none;
+}
+.item:hover .subitems{
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  background-color: aquamarine;
+}
+.subitems>div{
+  padding: 10px;
+}
+
+.link{
+  color:aliceblue;
+  text-decoration: none;
+}
+.student{
+  border:solid;
+  display:flex;
+  flex-direction: column;
+  padding:15px;
+
+}
+.navigation{
+  display:flex;
+  border: solid;
+}
+.border{
+  border-bottom: 10px;
+}
